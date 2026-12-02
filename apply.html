@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Loan - LoanVanta App</title>
+    <meta name="description" content="Apply for an instant personal loan on LoanVanta. Quick approval and direct bank transfer.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #f8f9fa; color: #333; line-height: 1.6; }
+        
+        /* Navbar */
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .logo-area { display: flex; align-items: center; gap: 10px; }
+        .logo-area h1 { font-size: 24px; color: #4a148c; }
+        .navbar a { text-decoration: none; color: #4a148c; font-weight: 600; }
+
+        /* Form Container */
+        .form-container {
+            max-width: 500px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .form-container h2 { color: #4a148c; text-align: center; margin-bottom: 20px; }
+        
+        .input-group { margin-bottom: 15px; }
+        .input-group label { display: block; margin-bottom: 5px; font-weight: 600; font-size: 14px; }
+        .input-group input, .input-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+            font-family: 'Poppins', sans-serif;
+        }
+        .input-group input:focus, .input-group select:focus {
+            outline: none;
+            border-color: #4a148c;
+            box-shadow: 0 0 5px rgba(74, 20, 140, 0.3);
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: #ffca28;
+            color: #000;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+        .btn-submit:hover { background: #ffb300; }
+
+        .disclaimer {
+            font-size: 12px;
+            color: #777;
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo-area">
+            <!-- Agar aapne logo upload kiya hai toh yahan img tag aayega -->
+            <h1>LoanVanta</h1>
+        </div>
+        <a href="index.html">Back to Home</a>
+    </nav>
+
+    <!-- Form -->
+    <div class="form-container">
+        <h2>Apply for Personal Loan</h2>
+        <form action="https://formsubmit.co/apnaemail@example.com" method="POST">
+            
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Mobile Number</label>
+                <input type="tel" name="mobile" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Loan Amount Required (₹)</label>
+                <select name="amount" required>
+                    <option value="" disabled selected>Select Loan Amount</option>
+                    <option value="5000">₹5,000</option>
+                    <option value="10000">₹10,000</option>
+                    <option value="25000">₹25,000</option>
+                    <option value="50000">₹50,000</option>
+                    <option value="100000">₹1,00,000</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit Application</button>
+            
+            <p class="disclaimer">By submitting, you agree to our Terms & Conditions and Privacy Policy.</p>
+        </form>
+    </div>
+
+</body>
+</html>
